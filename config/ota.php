@@ -14,7 +14,7 @@ return [
     // Mesin yang tidak tercantum di sini tidak mendapat tombol Update.
     'mesin' => [
         'sanding' => ['device_type' => 'sanding-kecil', 'folder' => 'sanding-kecil'],
-        'sanding-besar' => ['device_type' => 'sanding-besar', 'folder' => 'sanding-besar'],
+        'veneer' => ['device_type' => 'sanding-besar', 'folder' => 'sanding-besar'],
     ],
 
     // Kunci publik Ed25519 (32 byte, heksadesimal 64 karakter): pasangan kunci rahasia
